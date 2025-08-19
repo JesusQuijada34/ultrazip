@@ -1,0 +1,5 @@
+# Dependencias del paquete
+pyqt5
+py7zr
+rarfile
+rich
