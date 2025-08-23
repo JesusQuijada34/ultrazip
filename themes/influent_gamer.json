@@ -1,0 +1,33 @@
+{
+  "bg_color": [
+    6,
+    10,
+    24
+  ],
+  "panel_color": [
+    12,
+    18,
+    34
+  ],
+  "accent_color": [
+    0,
+    200,
+    255
+  ],
+  "text_color": [
+    220,
+    225,
+    235
+  ],
+  "muted_color": [
+    150,
+    160,
+    170
+  ],
+  "danger_color": [
+    255,
+    80,
+    80
+  ],
+  "font_name": null
+}
