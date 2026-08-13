@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <app>
-  <publisher>Influent</publisher>
+  <publisher>influent</publisher>
   <app>ultrazip</app>
   <name>Ultra ZIP - Pro Edition</name>
-  <version>v1.0-26.08-21.56-AlphaCube</version>
-  <correlationid>4df500116425c8209065804ace651e30bcfc80d4fcb5c4d848750648d38097c3</correlationid>
+  <version>v1.0-26.08-21.56</version>
+  <correlationid>0ea7a0ca762327668a713f09e3ba387cd6050c2746d8e4115b44f6c3ecfdd5c3</correlationid>
   <rate>Todas las edades</rate>
-  <author>Unknown</author>
+  <author>JesusQuijada34</author>
   <platform>AlphaCube</platform>
   <description>Estructura reparada por MoonFix</description>
   <year>2026</year>
